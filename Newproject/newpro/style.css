@@ -1,0 +1,59 @@
+.image{
+    text-align: center;
+}
+.para{
+    text-align: center;
+}
+.text{
+    text-align: center;
+    font-size: 70px;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.line{
+    border: none;
+    width: 420px;
+    height: 2px;
+    background: black;
+    margin: 5px auto;
+}
+.text1{
+    text-align: center;
+    font-family: 'montserrat',sans-serif;
+}
+.text2{
+    text-align: center;
+    font-family: 'roboto',sans-serif;
+    letter-spacing: 3px;
+}
+.submit{
+   
+    text-align: center;
+    font-weight: bolder;
+}
+.p1{
+    text-align: center;
+    font-weight: bold;
+}
+.submit1{
+    text-align: center;
+    font-weight: bolder;
+}
+.text3{
+    text-align: center;
+    font-weight: bolder;
+}
+.date{
+    text-align: center;
+    font-weight: bold;
+    font-size: 19px;
+}
+body{
+    background-image: url("image/bookpng.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: rgba(255, 255, 255, 0.8);
+    background-blend-mode: lighten;
+}   
